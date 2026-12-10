@@ -25,3 +25,7 @@ jobs:
 
       - name: Run unit and integration tests
         run: npm test
+
+      - name: Deploy to Render
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        run: curl -f -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
