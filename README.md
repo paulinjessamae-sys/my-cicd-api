@@ -4,7 +4,7 @@ A RESTful Node.js and Express API with automated testing (Jest & Supertest) and 
 
 ---
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 - **Backend Framework:** Node.js & Express
 - **Testing Framework:** Jest & Supertest (Unit & Integration Tests)
 - **Version Control & CI/CD Platform:** GitHub & GitHub Actions (`.github/workflows/ci-cd.yml`)
@@ -12,7 +12,7 @@ A RESTful Node.js and Express API with automated testing (Jest & Supertest) and 
 
 ---
 
-## 🔗 Live API Endpoints
+##  Live API Endpoints
 - **`GET /health`** — Health check endpoint returning API status and timestamp.
 - **`GET /api/items`** — Retrieves the list of sample menu items (`Iced Coffee`, `Matcha Latte`).
 - **`POST /api/calculate`** — Calculates the total cost based on `price` and `quantity` sent in the JSON request body.
